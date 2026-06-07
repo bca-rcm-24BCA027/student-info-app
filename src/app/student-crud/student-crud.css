@@ -1,0 +1,53 @@
+.crud-container{
+    width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h2{
+    text-align: center;
+    color: #0d6efd;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit{
+    background: orange;
+    color: white;
+}
+
+.delete{
+    background: red;
+    color: white;
+}
+
+table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th,td{
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background: #0d6efd;
+    color: white;
+}

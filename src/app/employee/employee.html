@@ -1,0 +1,25 @@
+<div class="employee-container">
+
+    <h2>Employee Directory</h2>
+
+    <table *ngIf="employees.length > 0">
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+        </tr>
+
+        <tr *ngFor="let emp of employees">
+            <td>{{emp.id}}</td>
+            <td>{{emp.name}}</td>
+            <td>{{emp.department}}</td>
+        </tr>
+
+    </table>
+
+    <h3 *ngIf="employees.length == 0">
+        No Employees Available
+    </h3>
+
+</div>

@@ -1,0 +1,47 @@
+<div class="container">
+
+    <h2>User Registration Form</h2>
+
+    <form>
+
+        <label>Name</label>
+        <input
+            type="text"
+            [(ngModel)]="name"
+            name="name">
+
+        <label>Email</label>
+        <input
+            type="email"
+            [(ngModel)]="email"
+            name="email">
+
+        <label>Age</label>
+        <input
+            type="number"
+            [(ngModel)]="age"
+            name="age">
+
+        <label>Course</label>
+        <input
+            type="text"
+            [(ngModel)]="course"
+            name="course">
+
+    </form>
+
+    <div class="output">
+
+        <h3>Entered Data</h3>
+
+        <p><strong>Name:</strong> {{name}}</p>
+
+        <p><strong>Email:</strong> {{email}}</p>
+
+        <p><strong>Age:</strong> {{age}}</p>
+
+        <p><strong>Course:</strong> {{course}}</p>
+
+    </div>
+
+</div>
